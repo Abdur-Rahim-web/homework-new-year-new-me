@@ -1,0 +1,141 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+#header{
+    height: 808px;
+    width: 1600px;
+    background-image: url(../images/banner/banner1.png);
+    background-repeat: no-repeat;
+}
+
+#header h1{
+    font-size: 65px;
+    font-weight: bold;
+    color: #151414;
+    padding: 216px 230px 24px 845px;
+    text-align: right;
+}
+
+#header p{
+    font-size: 16px;
+    line-height: 26px;
+    color: #444343;
+    padding-left: 876px;
+    padding-right: 230px;
+    text-align: right;
+}
+
+#header .btn{
+    padding: 32px 230px 166px 1210px;
+    text-align: right;
+}
+
+.btn button{
+    font-size: 20px;
+    font-weight: 600;
+    padding: 20px 25px;
+    color:#FFFFFF ;
+    background-color: #F15B22;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#failures .failures-container{
+    margin-left: 205px;
+    margin-right: 322px;
+    display: flex;
+    gap: 87px;
+}
+
+#failures .failures-container .img{
+    margin-top: 131px;
+    
+}
+
+#failures .failures-container .details{
+    width: 416px;
+    height: 400px;
+    margin-top: 370px;
+}
+
+#failures .failures-container .details h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: #151414;
+    padding-right: 80px ;
+    padding-bottom: 24px;
+}
+
+.failures-container .details p{
+    font-size: 16px;
+    line-height: 26px;
+    color: #444343;
+    padding-bottom: 24px;
+}
+
+.details .tick-list{
+    list-style: none;
+    padding-left: 0;
+}
+
+.details .tick-list li::before{
+    content: "\2714";
+    color: green;
+    font-weight: bold;
+}
+
+.details .tick-list li{
+    padding-bottom: 8px;
+    font-size: 16px;
+}
+
+#plans{
+    margin-top: 130px;
+}
+
+#plans .plans-container{
+        width: 1140px; 
+        margin: 0 230px;
+
+
+}
+
+#plans .plans-container h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: #151414;
+    text-align: center;
+}
+
+.plans-container .plans-box{
+    display: flex;
+    padding: 50px;
+    gap: 85px;
+    justify-content: space-between;
+}
+
+.plans-box .plans-card h3{
+    font-size: 30px;
+    font-weight: bold;
+    color: #151414;
+    padding-top: 20px;
+    padding-bottom: 16px;
+}
+
+.plans-box .plans-card p{
+    font-size: 25px;
+    color: #737272;
+}
+
+.plans-box .plans-card img{
+    padding-left: 20px;
+    padding-right:20px;
+}
